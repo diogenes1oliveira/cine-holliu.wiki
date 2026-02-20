@@ -38,3 +38,7 @@ CHAT.md: https://chatgpt.com/share/6998a334-0f18-800a-a993-b90c8a58ded2
 
 Goal: Assess whether GitHub can become the single source of truth for 
 code, planning, and execution without loss of visibility or governance.
+
+---
+
+> I speak your language now, so there's no misunderstanding between us
