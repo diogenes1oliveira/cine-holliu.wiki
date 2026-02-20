@@ -2,4 +2,5 @@ Welcome to the cine-holliu wiki!
 
 ## Links
 
-- [Issues](./ISSUES.md)
+- [Issues](./ISSUEs.md)
+- [Milestones](./MILESTONEs.md)
